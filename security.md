@@ -192,4 +192,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Hollow Knight · Updated 2026-12-19 · Shared under the MIT License*
+*Hollow Knight · Updated 2026-12-20 · Shared under the MIT License*
